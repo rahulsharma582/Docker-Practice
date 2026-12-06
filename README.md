@@ -5,18 +5,25 @@
 
 A hands-on learning repository for Docker fundamentals, image building, container lifecycle, networking, volumes, Compose and container security.
 
+## Labs
+
+| Lab | Location | Objective |
+|---|---|---|
+| 01 — NGINX basics | [Quick command reference](#quick-command-reference) | Pull, run, inspect and publish a container port |
+| 02 — Python HTTP | [labs/02-python-http](labs/02-python-http/README.md) | Build a non-root image, add health checks and run with Compose |
+
 ## Lab roadmap
 
-| Lab | Objective |
+| Topic | Learning objective |
 |---|---|
-| 01 — Images | Pull, inspect, tag and remove images |
-| 02 — Containers | Run, inspect, exec, logs, stop and remove containers |
-| 03 — Dockerfile | Build a small application image |
-| 04 — Storage | Use named volumes and bind mounts |
-| 05 — Networking | Create networks and connect containers |
-| 06 — Compose | Run multi-container applications |
-| 07 — Security | Use non-root users, minimal images and secret-safe configuration |
-| 08 — Troubleshooting | Diagnose port mapping, DNS, logs and health checks |
+| Images | Pull, inspect, tag and remove images |
+| Containers | Run, inspect, exec, logs, stop and remove containers |
+| Dockerfile | Build a small application image |
+| Storage | Use named volumes and bind mounts |
+| Networking | Create networks and connect containers |
+| Compose | Run multi-container applications |
+| Security | Use non-root users, minimal images and secret-safe configuration |
+| Troubleshooting | Diagnose port mapping, DNS, logs and health checks |
 
 ## Quick command reference
 
@@ -44,10 +51,6 @@ Open `http://localhost:8080` to verify the sample NGINX container.
 - Never bake credentials into Dockerfiles or image layers.
 - Add health checks and resource limits for long-running services.
 - Scan images before publishing them.
-
-## Current status
-
-This repository currently contains a learning guide. Add one folder per lab with its Dockerfile, Compose file, sample application and verification steps.
 
 ## License
 
