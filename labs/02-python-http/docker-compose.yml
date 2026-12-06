@@ -1,0 +1,16 @@
+services:
+  python-http:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: docker-practice-python-http:local
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
