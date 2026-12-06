@@ -1,0 +1,24 @@
+name: Docker Practice CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python syntax check
+        run: python -m compileall labs/02-python-http/app.py
+      - name: Docker Compose configuration
+        working-directory: labs/02-python-http
+        run: docker compose config --quiet
+      - name: Build lab image
+        run: docker build -t docker-practice-python-http:ci labs/02-python-http
